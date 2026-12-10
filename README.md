@@ -1,3 +1,3 @@
 # conflictdemo02
 just a demo2
-Name=kishore
+Name=kynox
